@@ -1,0 +1,14 @@
+{
+  "name": "sea",
+  "version": "1.0.0",
+  "description": "Node - single executable applications",
+  "license": "CC0-1.0",
+  "author": "TGJ Gilmore <tracyg.gilmore+npm@gmail.com>",
+  "type": "module",
+  "main": "hello.js",
+  "scripts": {
+    "build": "node --build-sea sea.json",
+    "start": "./sea Wolrd!"
+  },
+  "git repository": "https://github.com/tracygjg/node-sea"
+}
